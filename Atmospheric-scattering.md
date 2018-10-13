@@ -1,0 +1,1 @@
+Atmospheric scattering consists of two phase function and intesity of light (sun).
